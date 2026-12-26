@@ -1,0 +1,11 @@
+{
+  "name": "opensource-navigator",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Explore public GitHub repositories and discover newcomer-friendly issues.",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["open-source", "github", "good-first-issue", "developer-tools"],
+  "license": "MIT"
+}

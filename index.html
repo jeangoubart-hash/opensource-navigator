@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore public GitHub repositories, understand their activity, and discover beginner-friendly ways to contribute.">
+  <meta name="theme-color" content="#10131c">
+  <title>OpenSource Navigator — Find your way into open source</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="OpenSource Navigator home"><span class="brand-mark">⌘</span><span>OpenSource<span class="brand-light"> Navigator</span></span></a>
+    <a class="top-link" href="https://github.com" target="_blank" rel="noreferrer">Powered by GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="eyebrow"><span class="pulse"></span> YOUR OPEN SOURCE STARTING POINT</div>
+      <h1>Find your place<br>in <span>open source.</span></h1>
+      <p class="hero-copy">Understand a repository, discover approachable issues, and take your first step toward contributing.</p>
+      <form id="repo-form" class="search-form">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <label class="sr-only" for="repo-input">GitHub repository URL or owner/repository</label>
+        <input id="repo-input" name="repository" autocomplete="url" placeholder="Paste a GitHub URL or enter owner/repository" required>
+        <button id="analyze-button" type="submit">Explore repository <span aria-hidden="true">→</span></button>
+      </form>
+      <p class="search-hint">Try <button class="example-link" type="button" data-repo="vercel/next.js">vercel/next.js</button>, <button class="example-link" type="button" data-repo="godotengine/godot">godotengine/godot</button> or any public repository.</p>
+      <p class="privacy-note"><span aria-hidden="true">◈</span> No sign-in required. Public GitHub data only.</p>
+    </section>
+
+    <section id="status" class="status" aria-live="polite" hidden></section>
+
+    <section id="results" class="results" hidden>
+      <div class="repo-heading">
+        <div><div class="eyebrow">REPOSITORY OVERVIEW</div><h2 id="repo-name"></h2><p id="repo-description"></p></div>
+        <a id="repo-link" class="outline-link" target="_blank" rel="noreferrer">View on GitHub ↗</a>
+      </div>
+      <div id="stats" class="stats-grid"></div>
+      <div class="content-grid">
+        <section class="panel">
+          <div class="panel-title"><div><span class="panel-kicker">GET INVOLVED</span><h3>Good first steps</h3></div><span class="panel-icon">✳</span></div>
+          <p class="panel-intro">Issues labelled for newcomers or contributors looking for a place to help.</p>
+          <div id="issues-list" class="issue-list"></div>
+        </section>
+        <section class="panel readme-panel">
+          <div class="panel-title"><div><span class="panel-kicker">PROJECT GUIDE</span><h3>README preview</h3></div><span class="panel-icon">⌘</span></div>
+          <pre id="readme-preview" class="readme-preview">README content will appear here.</pre>
+          <a id="readme-link" class="text-link" target="_blank" rel="noreferrer">Read full documentation ↗</a>
+        </section>
+      </div>
+      <div class="bottom-note"><strong>How to use this overview</strong><span>Start by reading the contribution guide, check an issue's discussion before working on it, and follow the repository's own contribution rules.</span></div>
+    </section>
+
+    <section class="how-section">
+      <div class="eyebrow">A CLEARER WAY TO CONTRIBUTE</div>
+      <h2>Open source can feel like a big world.<br><span>Start with one repository.</span></h2>
+      <div class="steps">
+        <article><span class="step-number">01</span><h3>Explore</h3><p>Get a quick overview of a project's purpose, activity, and technology.</p></article>
+        <article><span class="step-number">02</span><h3>Find a starting point</h3><p>Browse issues that may be suitable for first-time contributors.</p></article>
+        <article><span class="step-number">03</span><h3>Learn and contribute</h3><p>Use the repository's own documentation and community guidelines to get involved.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#top"><span class="brand-mark">⌘</span><span>OpenSource<span class="brand-light"> Navigator</span></span></a><span>An independent open-source community tool. Not affiliated with GitHub.</span><a href="https://github.com" target="_blank" rel="noreferrer">GitHub ↗</a></footer>
+  <script src="app.js" defer></script>
+</body>
+</html>
